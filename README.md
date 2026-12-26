@@ -12,7 +12,7 @@ We prove joint continuity in law for the pairing $Q(\mathsf{M}, W)$ of symmetric
 
 ## Repository contents
 
-- `main.tex` / `main.pdf`: Manuscript source and compiled PDF.
+- `main.tex` / [`main.pdf`](main.pdf): Manuscript source and compiled PDF.
 - `figures/`: Clean vector PDF figures (`fig1_endpoint_partition_decomposition.pdf`, `fig2_cut_norm_vs_l1_oscillation.pdf`, `fig3_finite_support_exact_audit.pdf`).
 - `explore.py`: Exact rational and explicit numerical verification suite (5,918 assertions: 5,093 exact/symbolic, 825 numerical).
 - `independent_audit.py`: Clean-room exact-rational verification suite checking oscillatory Hadamard/complement/macro graphons up to Fourier size 4,096, countably infinite tails, relabeling invariance, and negative controls (1,075 exact mathematical assertions).
